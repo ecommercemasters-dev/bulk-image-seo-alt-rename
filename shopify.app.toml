@@ -1,10 +1,10 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
-client_id = "c1821e829758a1ae8876eb4d338f2390"
-name = "Bulk Image SEO - Alt & Rename"
-application_url = "https://bulk-image-seo-alt-rename.onrender.com"
+client_id = "591a3473acce66762f0b19f888ceb802"
+name = "Bulk Image SEO TM"
+application_url = "https://bulk-image-seo-tm.onrender.com"
 embedded = true
-handle = "bulk-image-seo-alt-rename"
+handle = "bulk-image-seo-tm"
 
 [build]
 automatically_update_urls_on_dev = true
@@ -26,9 +26,9 @@ scopes = "write_files,write_products"
 
 [auth]
 redirect_urls = [
-     "https://bulk-image-seo-alt-rename.onrender.com/auth/callback",
-     "https://bulk-image-seo-alt-rename.onrender.com/auth/shopify/callback", 
-     "https://bulk-image-seo-alt-rename.onrender.com/api/auth/callback"
+     "https://bulk-image-seo-tm.onrender.com/auth/callback",
+     "https://bulk-image-seo-tm.onrender.com/auth/shopify/callback", 
+     "https://bulk-image-seo-tm.onrender.com/api/auth/callback"
    ]
 
 [pos]
